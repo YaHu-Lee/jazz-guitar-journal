@@ -1,0 +1,9 @@
+.DS_Store
+private/
+*.wav
+*.m4a
+*.mp3
+*.mov
+*.mp4
+!lessons/01-blue-bossa/audio/Blue-Bossa-Demo-80.wav
+!lessons/01-blue-bossa/audio/Blue-Bossa-Practice-80.wav
