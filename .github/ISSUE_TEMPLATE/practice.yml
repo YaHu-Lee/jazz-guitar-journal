@@ -1,0 +1,33 @@
+name: 练习作业
+description: 记录一次练习、听感和需要反馈的地方
+title: "[练习] 第 01 课 · Blue Bossa · "
+body:
+  - type: markdown
+    attributes:
+      value: "这里的文字和附件均公开。录音可以留在私下的学习对话里。"
+  - type: input
+    id: lesson
+    attributes:
+      label: 日期、课次和小节
+      placeholder: "第 01 课 · Blue Bossa 第 1–8 小节"
+    validations:
+      required: true
+  - type: input
+    id: tempo
+    attributes:
+      label: 时长、速度、连续完成轮数
+      placeholder: "30 分钟，65 BPM，连续两轮"
+    validations:
+      required: true
+  - type: textarea
+    id: reflection
+    attributes:
+      label: 练习观察和课后题
+      description: 写下最稳的一处、最难的一处和听感。第 01 课可以比较 Gm7 与 G7 回到 Cm7 的差别。
+    validations:
+      required: true
+  - type: textarea
+    id: focus
+    attributes:
+      label: 希望老师重点听哪里
+      description: 可写小节、时间点或提供愿意公开的录音。复练结果可以补在评论中。
