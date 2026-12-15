@@ -2,6 +2,10 @@
 
 # 作业与反馈
 
+| 日期 | 课次与评语 | 原始录音 | 结果 |
+| --- | --- | --- | --- |
+| 2026-12-16 | [01 · Blue Bossa 前八小节](2026-12-16-L01.md) | [M4A · 2:08](audio/2026-12-16-L01-Blue-Bossa.m4a) | 通过，复练收音与力度 |
+
 每次练完留一条能在下次练习时用上的记录。最简写法是“第几课、速度、完成几轮、哪里卡住了”。
 
 **公开记录**　[开一条练习 Issue](https://github.com/YaHu-Lee/jazz-guitar-journal/issues/new?template=practice.yml)，或者复制[模板](template.md)到本目录，按日期和课次命名，例如 `YYYY-MM-DD-L01.md`。同一份作业的反馈和复练结果放在一起。

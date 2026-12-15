@@ -4,6 +4,8 @@
 
 **[开始第 01 课 · Blue Bossa 前八小节](lessons/01-blue-bossa/README.md)**　·　[学习进度](PROGRESS.md)　·　[作业与反馈](homework/README.md)
 
+**2026-12-16 · 第 01 课通过**　[回听第一份作业与评语](homework/2026-12-16-L01.md) · [下载原始录音](https://raw.githubusercontent.com/YaHu-Lee/jazz-guitar-journal/main/homework/audio/2026-12-16-L01-Blue-Bossa.m4a)
+
 ## 今天拿起琴先做什么
 
 打开[示范音轨](lessons/01-blue-bossa/audio/Blue-Bossa-Demo-80.wav)，等四拍预备。听到第 5 小节时，试着在三弦上跟唱 **C → B → C**。第二遍把这三个音放进和弦，再用[贝斯与打击乐伴奏](lessons/01-blue-bossa/audio/Blue-Bossa-Practice-80.wav)独立弹一轮。
@@ -25,4 +27,4 @@
 2. 下次上课时，把记录或链接发给老师。反馈按“已经做到的事、优先改的一处、下次怎么验证”来写。
 3. 把有依据的结果填进[进度表](PROGRESS.md)。保留之前的尝试，方便回听和比较。
 
-这是公开仓库。只在这里放愿意公开的内容。录音也可以只在对话里分享，公开记录只写练习结论。
+这是公开仓库。只在这里放愿意公开的内容。录音可以跟随作业归档，也可以留在对话里。
