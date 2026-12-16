@@ -2,13 +2,13 @@
 
 每天 30 分钟，从《Blue Bossa》和《Minor Swing》开始。用同一首曲子练伴奏、听和声，再试着让即兴旋律落在想听的音上。
 
-**[开始第 01 课 · Blue Bossa 前八小节](lessons/01-blue-bossa/README.md)**　·　[学习进度](PROGRESS.md)　·　[作业与反馈](homework/README.md)
+**[今天 · 第 02 课 · 同一句旋律，两个结尾](lessons/02-target-notes/README.md)**　·　[第 01 课](lessons/01-blue-bossa/README.md)　·　[学习进度](PROGRESS.md)　·　[作业与反馈](homework/README.md)
 
 **2026-12-16 · 第 01 课通过**　[回听第一份作业与评语](homework/2026-12-16-L01.md) · [下载原始录音](https://raw.githubusercontent.com/YaHu-Lee/jazz-guitar-journal/main/homework/audio/2026-12-16-L01-Blue-Bossa.m4a)
 
 ## 今天拿起琴先做什么
 
-打开[示范音轨](lessons/01-blue-bossa/audio/Blue-Bossa-Demo-80.wav)，等四拍预备。听到第 5 小节时，试着在三弦上跟唱 **C → B → C**。第二遍把这三个音放进和弦，再用[贝斯与打击乐伴奏](lessons/01-blue-bossa/audio/Blue-Bossa-Practice-80.wav)独立弹一轮。
+打开[接句音轨](lessons/02-target-notes/audio/Blue-Bossa-Echo-80.wav)，先听示范。0:15 在三弦弹 5 → 4 → 5 品，0:39 改成 5 → 4 → 3 品。最后用[三轮伴奏](lessons/02-target-notes/audio/Blue-Bossa-Practice-80.wav)录一遍，把第三轮留给自己的变化。
 
 ## 最初四周
 

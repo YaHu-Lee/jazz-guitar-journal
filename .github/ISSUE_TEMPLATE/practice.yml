@@ -1,6 +1,6 @@
 name: 练习作业
 description: 记录一次练习、听感和需要反馈的地方
-title: "[练习] 第 01 课 · Blue Bossa · "
+title: "[练习] 第 02 课 · Blue Bossa · "
 body:
   - type: markdown
     attributes:
@@ -9,21 +9,21 @@ body:
     id: lesson
     attributes:
       label: 日期、课次和小节
-      placeholder: "第 01 课 · Blue Bossa 第 1–8 小节"
+      placeholder: "第 02 课 · Blue Bossa 第 5–8 小节"
     validations:
       required: true
   - type: input
     id: tempo
     attributes:
       label: 时长、速度、连续完成轮数
-      placeholder: "30 分钟，65 BPM，连续两轮"
+      placeholder: "30 分钟，80 BPM，连续三轮"
     validations:
       required: true
   - type: textarea
     id: reflection
     attributes:
       label: 练习观察和课后题
-      description: 写下最稳的一处、最难的一处和听感。第 01 课可以比较 Gm7 与 G7 回到 Cm7 的差别。
+      description: 第三轮改了哪里？选了哪个落点？比较 C 和 B♭ 两个结尾的听感。
     validations:
       required: true
   - type: textarea

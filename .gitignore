@@ -7,3 +7,6 @@ private/
 *.mp4
 !lessons/01-blue-bossa/audio/Blue-Bossa-Demo-80.wav
 !lessons/01-blue-bossa/audio/Blue-Bossa-Practice-80.wav
+!lessons/02-target-notes/audio/Blue-Bossa-Echo-80.wav
+!lessons/02-target-notes/audio/Blue-Bossa-Practice-60.wav
+!lessons/02-target-notes/audio/Blue-Bossa-Practice-80.wav
